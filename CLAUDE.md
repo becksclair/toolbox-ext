@@ -12,7 +12,7 @@ This is a **submodule** within the larger [media-toolbox](../README.md) monorepo
 
 ### Directory Layout
 
-```
+```text
 toolbox-ext/
 ├── entrypoints/              # WXT auto-discovers these files
 │   ├── background.ts         # Service worker (Manifest V3)
@@ -261,8 +261,8 @@ For now, the extension is a scaffold with minimal wiring.
 
 ## Useful Links
 
-- **WXT Docs**: https://wxt.dev/
-- **React Docs**: https://react.dev/
-- **Chrome Extension Docs**: https://developer.chrome.com/docs/extensions/
-- **Manifest V3 Guide**: https://developer.chrome.com/docs/extensions/mv3/
-- **Media Toolbox Parent Repo**: https://github.com/becksclair/media-toolbox
+- **WXT Docs**: <https://wxt.dev/>
+- **React Docs**: <https://react.dev/>
+- **Chrome Extension Docs**: <https://developer.chrome.com/docs/extensions/>
+- **Manifest V3 Guide**: <https://developer.chrome.com/docs/extensions/mv3/>
+- **Media Toolbox Parent Repo**: <https://github.com/becksclair/media-toolbox>
